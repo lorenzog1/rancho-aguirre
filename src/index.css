@@ -1,0 +1,44 @@
+@import 'tailwindcss';
+
+@font-face {
+  font-family: 'PP Neue Montreal Mono';
+  src: url('./imports/pp-neue-montreal-mono-3.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'PP Neue Montreal Mono';
+  src: url('./imports/pp-neue-montreal-mono.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --color-bg: #000000;
+  --color-panel: #111111;
+  --color-text: #ffffff;
+  --color-muted: rgba(255, 255, 255, 0.5);
+  --color-border: rgba(255, 255, 255, 0.12);
+  --font-mono: 'PP Neue Montreal Mono', 'Courier New', Courier, monospace;
+  --nav-width: 160px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+  background: #000;
+  color: var(--color-text);
+  font-family: var(--font-mono);
+}
+
+::-webkit-scrollbar {
+  display: none;
+}

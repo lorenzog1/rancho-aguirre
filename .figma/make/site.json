@@ -1,0 +1,10 @@
+{
+  "description": "Showcases Rancho Aguirre's brand with a sleek landing page featuring a full-bleed video, prominent logo, and vertical menu for easy navigation.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
